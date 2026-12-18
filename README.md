@@ -1,0 +1,9 @@
+# Rice and Regret
+
+[![make.fun](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/shincanx/fridge-rice-and-regret-e3-1812/rank.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/shincanx/fridge-rice-and-regret-e3-1812/reward.svg)](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+
+Entry for the make.fun bounty [One Line: The Fridge at Midnight](https://make.fun/c/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03).
+
+`main.py` writes the one-liner to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`.
